@@ -1,68 +1,60 @@
 # Learning Goal 3
 
-**Title:**
-_A short, concrete name for this goal._
-
----
+**Title:** Improving my teamwork and collaboration skills
 
 ## 1. What will you achieve?
 
-_State the goal clearly and concretely. What skill, output or milestone are you aiming for?
-Make it something that can be checked: a thing that exists, a number that is met, a skill you can demonstrate._
+I want to improve my ability to work in a team, share responsibilities and collaborate with people who have different ideas and ways of working. I want to become more comfortable trusting others and making decisions together.
 
 **I will be finished when:**
-_Write the finish line here, in one sentence._
 
----
+I have actively contributed to the group project, shared responsibilities with my teammates and participated in important decisions while maintaining good communication throughout the project.
 
 ## 2. Why do you want to achieve it?
 
-_Explain why this learning goal is of value to you. Not why it is generally useful - why it matters
-to you, your interests, your Big Project, or where you want to go after this minor._
-
----
+I usually prefer working independently because I feel I can organise myself better and have more control over the final result. However, working on a large project with other people is an opportunity to challenge myself and improve an important skill. I want to learn how to listen to different perspectives, trust other people's work and understand how a team can achieve more by combining everyone's strengths.
 
 ## 3. How will you achieve it?
 
-_What steps, activities or methods will you use? Break it into concrete actions, not intentions._
-
-1.
-2.
-3.
-4.
-
----
+1. Communicate regularly with my teammates and participate actively in group meetings.
+2. Share responsibilities and agree on clear tasks and deadlines.
+3. Listen to other people's ideas and be open to different approaches, even when they are different from mine.
+4. Ask for and give feedback regularly, reflecting on how I can improve my contribution to the team.
 
 ## 4. Who or what do you need?
 
 **People:**
-_Peers, instructors, domain experts - name them if you can, and say what you need from each._
+- My project teammates, to share responsibilities, exchange ideas and give each other feedback.
+- Our instructors, to provide guidance and help us resolve difficulties when necessary.
 
 **Tools & software:**
+- WhatsApp or another communication platform.
+- Google Drive for sharing documents and materials.
+- Trello, Notion or another task-management tool.
 
 **Data & resources:**
+- Team agreements and project planning documents.
+- Feedback from teammates and instructors.
+- Resources about teamwork, communication and collaboration.
 
 **Possible obstacles, and what I will do about them:**
 
----
+I may find it difficult to give up some control over the project or accept approaches that are different from mine. I will try to communicate openly, trust my teammates and focus on the common goal rather than only on my own way of doing things.
 
 ## 5. Timeline
 
-**Start date:**
+**Start date:** 2027-02-01
 
-**Target completion date:**
+**Target completion date:** 2026-11-20
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 |  |  |
-| 2 |  |  |
-| 3 |  |  |
-| 4 |  |  |
+| 1 | Agree on team roles, responsibilities and communication methods | - |
+| 2 | Complete tasks while maintaining regular communication | - |
+| 3 | Give and receive feedback and improve collaboration | - |
+| 4 | Evaluate my teamwork and identify what I have improved | - |
 
 ### Gantt chart
-
-_Replace the example below with your own. See [GANTT_CHART_GUIDE.md](GANTT_CHART_GUIDE.md).
-GitHub renders this automatically - you do not need any extra software._
 
 ```mermaid
 gantt
@@ -70,25 +62,21 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %b %d
 
-    section Explore
-    Read up on the topic        :a1, 2027-02-01, 14d
-    Pick tools and approach     :a2, after a1, 7d
+    section Organisation
+    Define roles and responsibilities :a1, 2027-02-01, 7d
+    Establish communication routines :a2, after a1, 7d
 
-    section Build
-    First working version       :b1, after a2, 21d
-    Test and get feedback       :b2, after b1, 14d
+    section Collaboration
+    Work and communicate with the team :b1, 2027-02-15, 28d
+    Exchange feedback and improve :b2, 2027-03-01, 21d
 
-    section Finish
-    Improve based on feedback   :c1, after b2, 14d
-    Write up the result         :c2, after c1, 7d
+    section Evaluation
+    Review my contribution to the team :c1, 2027-03-22, 7d
+    Reflect on my personal progress :c2, after c1, 7d
 ```
-
----
 
 ## 6. Progress log
 
-_Update this as you go through Term 2. Short entries are fine - but date them._
-
 | Date | What I did | Where I am now |
 |---|---|---|
-|  |  |  |
+| | | |
