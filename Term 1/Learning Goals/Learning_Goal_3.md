@@ -49,31 +49,10 @@ I may find it difficult to give up some control over the project or accept appro
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 | Agree on team roles, responsibilities and communication methods | - |
-| 2 | Complete tasks while maintaining regular communication | - |
-| 3 | Give and receive feedback and improve collaboration | - |
-| 4 | Evaluate my teamwork and identify what I have improved | - |
-
-### Gantt chart
-
-```mermaid
-gantt
-    title Learning Goal 3 - Timeline
-    dateFormat YYYY-MM-DD
-    axisFormat %b %d
-
-    section Organisation
-    Define roles and responsibilities :a1, 2027-02-01, 7d
-    Establish communication routines :a2, after a1, 7d
-
-    section Collaboration
-    Work and communicate with the team :b1, 2027-02-15, 28d
-    Exchange feedback and improve :b2, 2027-03-01, 21d
-
-    section Evaluation
-    Review my contribution to the team :c1, 2027-03-22, 7d
-    Reflect on my personal progress :c2, after c1, 7d
-```
+| 1 | Agree on team roles, responsibilities and communication methods
+| 2 | Complete tasks while maintaining regular communication
+| 3 | Give and receive feedback and improve collaboration 
+| 4 | Evaluate my teamwork and identify what I have improved
 
 ## 6. Progress log
 
