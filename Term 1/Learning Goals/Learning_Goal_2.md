@@ -1,68 +1,62 @@
 # Learning Goal 2
 
-**Title:**
-_A short, concrete name for this goal._
-
----
+**Title:** Making AI feel more human
 
 ## 1. What will you achieve?
 
-_State the goal clearly and concretely. What skill, output or milestone are you aiming for?
-Make it something that can be checked: a thing that exists, a number that is met, a skill you can demonstrate._
+I want to understand how to make an AI communicate in a more natural and human-like way. I want to explore how personality, humour, emotions, memory and conversational style can make interactions feel more like talking to a real person.
 
 **I will be finished when:**
-_Write the finish line here, in one sentence._
 
----
+I have designed and tested a consistent AI personality that can hold natural conversations, use humour appropriately and remember relevant information from previous interactions.
 
 ## 2. Why do you want to achieve it?
 
-_Explain why this learning goal is of value to you. Not why it is generally useful - why it matters
-to you, your interests, your Big Project, or where you want to go after this minor._
-
----
+I find the relationship between humans and artificial intelligence very interesting. I believe the future of AI is not only about providing information or completing tasks, but also about creating experiences that people enjoy and connect with. One time Bob said: "I am afraid of my son coming home one day with an ai girlfriend". I just want to understand what makes a conversation feel genuine and how can i create a stronger sense of connection between the AI and the person, a key part for what we're trying to achieve. 
 
 ## 3. How will you achieve it?
 
-_What steps, activities or methods will you use? Break it into concrete actions, not intentions._
-
-1.
-2.
-3.
-4.
-
----
+1. Research human communication, personality, humour and emotional intelligence.
+2. Explore how AI can understand context, recognise emotions and remember previous conversations.
+3. Try to make the AI more genuine and authentic giving it fake emotions. 
+4. Study examples of human-like AI interactions and identify what makes them feel natural or artificial.
+5. Design and test different conversational styles, personalities and memory features.
 
 ## 4. Who or what do you need?
 
 **People:**
-_Peers, instructors, domain experts - name them if you can, and say what you need from each._
+- My project teammates, to discuss ideas and evaluate different personality approaches.
+- Potential users, to give feedback on whether the conversations feel natural.
+- People with knowledge of psychology or human-AI interaction, if possible.
 
 **Tools & software:**
+- LLMs and prompt engineering tools.
+- AI memory or personalisation systems.
+- Voice and conversational AI tools, if available.
 
 **Data & resources:**
+- Research about human communication, humour and emotional intelligence.
+- Studies about human-AI interaction and conversational design.
+- Examples of AI companions and conversational applications.
 
 **Possible obstacles, and what I will do about them:**
 
----
+Making an AI feel genuinely human is possible? I want to know. It may still produce repetitive or artificial responses or allucenate so I will test different approaches, collect feedback and focus on specific aspects such as personality, humour and memory instead of trying to solve everything at once.
 
 ## 5. Timeline
 
-**Start date:**
+**Start date:** 2026-11-20
 
-**Target completion date:**
+**Target completion date:** 2027-01-22
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 |  |  |
-| 2 |  |  |
-| 3 |  |  |
-| 4 |  |  |
+| 1 | Research human communication, humour and emotional intelligence | 2026-11-4 |
+| 2 | Understand AI memory and personalisation techniques | 2026-11-11 |
+| 3 | Design and implement a consistent AI personality | Christmas Holidays |
+| 4 | Test conversations and evaluate how natural they feel | 2027-01-08 |
 
 ### Gantt chart
-
-_Replace the example below with your own. See [GANTT_CHART_GUIDE.md](GANTT_CHART_GUIDE.md).
-GitHub renders this automatically - you do not need any extra software._
 
 ```mermaid
 gantt
@@ -70,25 +64,21 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %b %d
 
-    section Explore
-    Read up on the topic        :a1, 2027-02-01, 14d
-    Pick tools and approach     :a2, after a1, 7d
+    section Research
+    Study human communication and humour :a1, 2026-11-20, 14d
+    Explore AI memory and personalisation :a2, after a1, 14d
 
-    section Build
-    First working version       :b1, after a2, 21d
-    Test and get feedback       :b2, after b1, 14d
+    section Design
+    Define personality and conversational style :b1, after a2, 14d
+    Implement personality and memory features :b2, after b1, 14d
 
-    section Finish
-    Improve based on feedback   :c1, after b2, 14d
-    Write up the result         :c2, after c1, 7d
+    section Testing
+    Test conversations and collect feedback :c1, after b2, 7d
+    Evaluate and improve the results :c2, after c1, 7d
 ```
-
----
 
 ## 6. Progress log
 
-_Update this as you go through Term 2. Short entries are fine - but date them._
-
 | Date | What I did | Where I am now |
 |---|---|---|
-|  |  |  |
+| | | |
