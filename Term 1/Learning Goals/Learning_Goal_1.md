@@ -4,7 +4,7 @@
 
 ## 1. What will you achieve?
 
-I want to learn how to create and develop an AI chatbot using existing language models (LLMs), tools and different techniques. My goal is to understand how chatbots work and how to customise one so that it offers something different from a standard chatbot that only answers questions trying to make it as a human conversation as possible. 
+I want to learn how to create and develop an AI chatbot using existing language models (LLMs), tools and different techniques. My goal is to understand how chatbots work and how to customise one so that it offers something different from a standard chatbot that only answers questions, trying to make it as a human conversation as possible. 
 
 **I will be finished when:**
 
