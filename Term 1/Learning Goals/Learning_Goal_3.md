@@ -41,14 +41,7 @@ I usually prefer working independently because I feel I can organise myself bett
 
 I may find it difficult to give up some control over the project or accept approaches that are different from mine. I will try to communicate openly, trust my teammates and focus on the common goal rather than only on my own way of doing things.
 
-## 5. Timeline
-
-**Start date:** 2027-02-01
-
-**Target completion date:** 2026-11-20
-
-| Milestone | What is done by then | 
-|---|---|---|
+Things im going to work on: 
 | 1 | Agree on team roles, responsibilities and communication methods
 | 2 | Complete tasks while maintaining regular communication
 | 3 | Give and receive feedback and improve collaboration 
