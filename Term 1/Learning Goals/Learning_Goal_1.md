@@ -4,21 +4,22 @@
 
 ## 1. What will you achieve?
 
-I want to learn how to create and develop an AI chatbot using existing language models (LLMs), tools and different techniques. My goal is to understand how chatbots work and how to customise one so that it offers something different from a standard chatbot that only answers questions.
+I want to learn how to create and develop an AI chatbot using existing language models (LLMs), tools and different techniques. My goal is to understand how chatbots work and how to customise one so that it offers something different from a standard chatbot that only answers questions trying to make it as a human conversation as possible. 
 
 **I will be finished when:**
 
-I have developed a basic working chatbot prototype with its own instructions, personality and conversational behaviour.
+When I have developed a basic working chatbot prototype with its own instructions, personality and conversational behaviour.
 
 ## 2. Why do you want to achieve it?
 
-I am interested in understanding how artificial intelligence works and how these technologies are created. I don't want to limit myself to using existing AI tools; I want to learn how to build and customise something of my own. I also think this knowledge could be useful for my future career in audiovisual media and creative projects.
+I am interested in understanding how artificial intelligence works and how these technologies are created. I don't want to limit myself to using existing AI tools; I want to learn how to build and customise something of my own with the goal of making its behaviour as genuenly human as posible. 
+I also think this knowledge could be useful for my future career in audiovisual media and creative projects.
 
 ## 3. How will you achieve it?
 
 1. Research how LLMs and AI chatbots work.
 2. Explore different AI platforms, APIs and tools that allow me to create a chatbot.
-3. Build a basic chatbot using an existing language model.
+3. Build a basic chatbot using an existing language model and dataset, but train it by myself also with my own data. 
 4. Experiment with prompts, instructions and configurations to customise its behaviour and test the results.
 
 ## 4. Who or what do you need?
@@ -42,16 +43,16 @@ I may find some technical concepts difficult because I don't have much experienc
 
 ## 5. Timeline
 
-**Start date:** 2027-02-01
+**Start date:** 2026-11-20
 
-**Target completion date:** 2027-04-04
+**Target completion date:** 2027-01-22
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 | Understand the basics of LLMs and chatbots | 2027-02-14 |
-| 2 | Choose the tools and create a basic chatbot | 2027-02-28 |
-| 3 | Customise the chatbot and experiment with its behaviour | 2027-03-21 |
-| 4 | Have a working prototype and document what I learned | 2027-04-04 |
+| 1 | Understand the basics of LLMs and chatbots | 2026-11-27 |
+| 2 | Choose the tools and create a basic chatbot | 2027-11-11 |
+| 3 | Customise the chatbot and experiment with its behaviour | Christmas holidays |
+| 4 | Have a working prototype and document what I learned | 2027-01-15 |
 
 ### Gantt chart
 
