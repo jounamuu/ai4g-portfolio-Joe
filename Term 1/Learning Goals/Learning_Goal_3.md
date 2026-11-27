@@ -47,7 +47,7 @@ I may find it difficult to give up some control over the project or accept appro
 
 **Target completion date:** 2026-11-20
 
-| Milestone | What is done by then | Deadline |
+| Milestone | What is done by then | 
 |---|---|---|
 | 1 | Agree on team roles, responsibilities and communication methods
 | 2 | Complete tasks while maintaining regular communication
