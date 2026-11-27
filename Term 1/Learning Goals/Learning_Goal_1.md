@@ -1,68 +1,59 @@
 # Learning Goal 1
 
-**Title:**
-_A short, concrete name for this goal._
-
----
+**Title:** Creating and developing a unique AI chatbot
 
 ## 1. What will you achieve?
 
-_State the goal clearly and concretely. What skill, output or milestone are you aiming for?
-Make it something that can be checked: a thing that exists, a number that is met, a skill you can demonstrate._
+I want to learn how to create and develop an AI chatbot using existing language models (LLMs), tools and different techniques. My goal is to understand how chatbots work and how to customise one so that it offers something different from a standard chatbot that only answers questions.
 
 **I will be finished when:**
-_Write the finish line here, in one sentence._
 
----
+I have developed a basic working chatbot prototype with its own instructions, personality and conversational behaviour.
 
 ## 2. Why do you want to achieve it?
 
-_Explain why this learning goal is of value to you. Not why it is generally useful - why it matters
-to you, your interests, your Big Project, or where you want to go after this minor._
-
----
+I am interested in understanding how artificial intelligence works and how these technologies are created. I don't want to limit myself to using existing AI tools; I want to learn how to build and customise something of my own. I also think this knowledge could be useful for my future career in audiovisual media and creative projects.
 
 ## 3. How will you achieve it?
 
-_What steps, activities or methods will you use? Break it into concrete actions, not intentions._
-
-1.
-2.
-3.
-4.
-
----
+1. Research how LLMs and AI chatbots work.
+2. Explore different AI platforms, APIs and tools that allow me to create a chatbot.
+3. Build a basic chatbot using an existing language model.
+4. Experiment with prompts, instructions and configurations to customise its behaviour and test the results.
 
 ## 4. Who or what do you need?
 
 **People:**
-_Peers, instructors, domain experts - name them if you can, and say what you need from each._
+- My project teammates, to share technical knowledge and help solve problems.
+- Instructors or people with experience in AI development, if guidance is needed.
 
 **Tools & software:**
+- An existing LLM or AI API.
+- Python or other tools required to connect and customise the model.
+- Online platforms for chatbot development.
 
 **Data & resources:**
+- Tutorials and documentation about LLMs, APIs and prompt engineering.
+- Examples of existing AI chatbots and their architectures.
 
 **Possible obstacles, and what I will do about them:**
 
----
+I may find some technical concepts difficult because I don't have much experience in AI development. I will start with existing models and beginner-friendly tools instead of trying to build an AI from scratch. I will also divide the process into small steps and use tutorials when necessary.
 
 ## 5. Timeline
 
-**Start date:**
+**Start date:** 2027-02-01
 
-**Target completion date:**
+**Target completion date:** 2027-04-04
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 |  |  |
-| 2 |  |  |
-| 3 |  |  |
-| 4 |  |  |
+| 1 | Understand the basics of LLMs and chatbots | 2027-02-14 |
+| 2 | Choose the tools and create a basic chatbot | 2027-02-28 |
+| 3 | Customise the chatbot and experiment with its behaviour | 2027-03-21 |
+| 4 | Have a working prototype and document what I learned | 2027-04-04 |
 
 ### Gantt chart
-
-_Replace the example below with your own. See [GANTT_CHART_GUIDE.md](GANTT_CHART_GUIDE.md).
-GitHub renders this automatically - you do not need any extra software._
 
 ```mermaid
 gantt
@@ -71,24 +62,20 @@ gantt
     axisFormat %b %d
 
     section Explore
-    Read up on the topic        :a1, 2027-02-01, 14d
-    Pick tools and approach     :a2, after a1, 7d
+    Research LLMs and chatbots :a1, 2027-02-01, 14d
+    Choose tools and platforms :a2, after a1, 14d
 
     section Build
-    First working version       :b1, after a2, 21d
-    Test and get feedback       :b2, after b1, 14d
+    Create a basic chatbot :b1, after a2, 14d
+    Customise and experiment :b2, after b1, 21d
 
     section Finish
-    Improve based on feedback   :c1, after b2, 14d
-    Write up the result         :c2, after c1, 7d
+    Test the prototype :c1, after b2, 7d
+    Document the results :c2, after c1, 7d
 ```
-
----
 
 ## 6. Progress log
 
-_Update this as you go through Term 2. Short entries are fine - but date them._
-
 | Date | What I did | Where I am now |
 |---|---|---|
-|  |  |  |
+| | | |
