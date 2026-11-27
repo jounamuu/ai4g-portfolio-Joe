@@ -63,7 +63,7 @@ gantt
     axisFormat %b %d
 
     section Explore
-    Research LLMs and chatbots :a1, 2027-02-01, 14d
+    Research LLMs and chatbots :a1, 2026-11-20, 14d
     Choose tools and platforms :a2, after a1, 14d
 
     section Build
