@@ -1,51 +1,84 @@
 # Learning Goal 3
 
-**Title:** Improving my teamwork and collaboration skills
+**Title:** Exploring generative AI for visual design
 
 ## 1. What will you achieve?
 
-I want to improve my ability to work in a team, share responsibilities and collaborate with people who have different ideas and ways of working. I want to become more comfortable trusting others and making decisions together.
+I want to learn more about generative AI and how to use it as a creative tool to develop the entire visual aspect of an application. I want to explore how AI can help me create the app's interface, character (avatar), visual identity, animations and other visual elements.
 
 **I will be finished when:**
 
-I have actively contributed to the group project, shared responsibilities with my teammates and participated in important decisions while maintaining good communication throughout the project.
+I want to design and develop the main visual elements of the app, including its user interface, character design and overall visual identity, using generative AI tools throughout the creative process.
 
 ## 2. Why do you want to achieve it?
 
-I usually prefer working independently because I feel I can organise myself better and have more control over the final result. However, working on a large project with other people is an opportunity to challenge myself and improve an important skill. I want to learn how to listen to different perspectives, trust other people's work and understand how a team can achieve more by combining everyone's strengths.
+I find generative AI extremely interesting, especially its potential in creative fields. I want to understand how these tools work and how they can be used to create things that would normally require different artistic and technical skills. Since I am interested in audiovisual creation and design, I see this project as an opportunity to experiment with generative AI and learn how to use it to turn creative ideas into actual visual products. I also want to understand how AI can be combined with traditional design tools to achieve better results.
 
 ## 3. How will you achieve it?
 
-1. Communicate regularly with my teammates and participate actively in group meetings.
-2. Share responsibilities and agree on clear tasks and deadlines.
-3. Listen to other people's ideas and be open to different approaches, even when they are different from mine.
-4. Ask for and give feedback regularly, reflecting on how I can improve my contribution to the team.
+1. Research and explore different generative AI tools for image generation, animation and interface design.
+2. Experiment with different prompts and techniques to achieve consistent visual styles.
+3. Design the app's character or avatar, exploring different appearances, expressions and animations.
+4. Create the app's user interface (UI), including its screens, layouts, buttons and visual elements.
+5. Develop the overall visual identity and make sure all the elements have a consistent aesthetic.
+6. Test different tools and approaches, evaluate the results and improve the final designs.
 
 ## 4. Who or what do you need?
 
 **People:**
-- My project teammates, to share responsibilities, exchange ideas and give each other feedback.
-- Our instructors, to provide guidance and help us resolve difficulties when necessary.
+- My project teammates, to discuss visual ideas and receive feedback.
+- People with experience in graphic design, UI/UX or generative AI, if possible.
+- Our instructors, for guidance and feedback.
 
 **Tools & software:**
-- WhatsApp or another communication platform.
-- Google Drive for sharing documents and materials.
-- Trello, Notion or another task-management tool.
+- Generative AI tools for image and video creation.
+- AI-powered design and animation tools.
+- Other creative software for editing and refining visual elements.
 
 **Data & resources:**
-- Team agreements and project planning documents.
-- Feedback from teammates and instructors.
-- Resources about teamwork, communication and collaboration.
+- Tutorials and guides about generative AI and prompt engineering.
+- Research about AI-generated images, animation and design.
+- Examples of app interfaces, character designs and visual identities.
+- Visual references and inspiration for the app's aesthetic.
 
 **Possible obstacles, and what I will do about them:**
 
-I may find it difficult to give up some control over the project or accept approaches that are different from mine. I will try to communicate openly, trust my teammates and focus on the common goal rather than only on my own way of doing things.
+I may find it difficult to achieve consistent results when generating visual elements with AI, especially when creating the same character in different poses, expressions or situations. I may also struggle to turn AI-generated images into a functional and coherent app interface. I will experiment with different tools, improve my prompting techniques and combine AI-generated content with traditional design software whenever necessary.
 
-Things im going to work on: 
-| 1 | Agree on team roles, responsibilities and communication methods
-| 2 | Complete tasks while maintaining regular communication
-| 3 | Give and receive feedback and improve collaboration 
-| 4 | Evaluate my teamwork and identify what I have improved
+## 5. Timeline
+
+**Start date:** 2026-11-20
+
+**Target completion date:** 2027-01-22
+
+| Milestone | What is done by then | Deadline |
+|---|---|---|
+| 1 | Research different generative AI tools and understand their creative possibilities | 2026-12-04 |
+| 2 | Experiment with image generation and define the app's visual identity | 2026-12-18 |
+| 3 | Design the app's character/avatar, including different expressions and visual elements | Christmas Holidays |
+| 4 | Design the main app interface and integrate the visual elements | 2027-01-08 |
+| 5 | Refine the designs and prepare the final visual prototype | 2027-01-22 |
+
+### Gantt chart
+
+```mermaid
+gantt
+    title Learning Goal 3 - Timeline
+    dateFormat YYYY-MM-DD
+    axisFormat %b %d
+
+    section Research
+    Explore generative AI tools :a1, 2026-11-20, 14d
+    Learn prompting and visual generation :a2, after a1, 14d
+
+    section Visual Development
+    Define visual identity and aesthetic :b1, after a2, 14d
+    Design character and avatar :b2, after b1, 14d
+
+    section UI Design
+    Create app interface and main screens :c1, after b2, 14d
+    Refine and integrate visual elements :c2, after c1, 14d
+```
 
 ## 6. Progress log
 
