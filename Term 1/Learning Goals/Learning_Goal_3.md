@@ -84,4 +84,9 @@ gantt
 
 | Date | What I did | Where I am now |
 |---|---|---|
-| | | |
+| 03/12/2026 | Explored how generative AI could help me create a visual identity, character and interface for an application. | I started understanding how AI can support the creative design process. |
+| 17/12/2026 | Generated different character concepts and experimented with shapes, colours, facial expressions and visual styles. | I have selected a visual direction based on a friendly and expressive robot character. |
+| 17/12/2026 | Experimented with different environments, including a living room, kitchen, park and beach. | I understand the importance of maintaining a consistent visual style across different environments. |
+| 17/12/2026 | Refined the character's proportions, screen-based face, colour palette and composition through multiple AI-generated iterations. | I have established the main visual identity of the character. |
+| 20/12/2026 | Worked with Streamlit to create a functional chatbot interface. | I have a basic working interface, but the final visual design still needs to be implemented. |
+| 23/12/2026 | Reviewed the visual direction and the current technical prototype. | My next challenge is to connect the character, environments, animations and interface with the working chatbot. |
