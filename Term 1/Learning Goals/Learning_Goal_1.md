@@ -77,6 +77,13 @@ gantt
 
 ## 6. Progress log
 
+## 6. Progress log
+
 | Date | What I did | Where I am now |
 |---|---|---|
-| | | |
+| 27/11/2026 | Researched how LLMs work and how they can be adapted to create a chatbot with a specific personality. | I understand the basic differences between prompting, fine-tuning and using external datasets. |
+| 15/12/2026 | Researched and downloaded four datasets focused on humour, natural conversations, empathy and emotional support. | I have a better understanding of how conversational datasets are structured. |
+| 17/12/2026 | Set up the Python environment in VS Code and connected the Gemini API to my chatbot. | I have a working chatbot with its own personality and a basic interface. |
+| 20/12/2026 | Developed and tested an automatic memory system using Python and SQLite. | The AI can remember relevant information, update memories and personalise its responses. |
+| 20/12/2026 | Combined, cleaned and filtered the four datasets. I also used Gemini to review the quality of the examples. | I have 7,125 selected conversation examples ready for the next stage. |
+| 20/12/2026 | Explored how to integrate the datasets using embeddings and RAG. | My next step is to connect the datasets to the chatbot and test whether they improve its responses. |
