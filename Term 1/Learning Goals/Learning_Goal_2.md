@@ -81,4 +81,9 @@ gantt
 
 | Date | What I did | Where I am now |
 |---|---|---|
-| | | |
+| 27/11/2026 | Researched human-AI interaction, trust, psychological safety and natural communication. | I understand better what makes an interaction with AI feel natural and genuine. |
+| 15/12/2026 | Defined the AI's personality, including its humour, sarcasm, empathy, curiosity and communication style. | I have a clear idea of how the AI should behave and what makes it different from a traditional chatbot. |
+| 17/12/2026 | Analysed conversation datasets to understand how people express emotions, use humour and support each other. | I have identified different conversational and emotional support strategies. |
+| 20/12/2026 | Developed a system with instructions to help the AI respond to different emotional situations. | The AI can adapt its tone and balance humour with emotional support, although more testing is needed. |
+| 20/12/2026 | Tested automatic memory and personalised conversations. I removed unnecessary memory confirmation questions. | Conversations feel more fluid, personal and less robotic. |
+| 23/12/2026 | Identified areas where the chatbot could still improve. | I want to improve its spontaneity, personality and ability to understand when humour is appropriate. |
